@@ -52,8 +52,10 @@ I mostly build REST APIs with Kotlin/Spring Boot, C#/.NET and NestJS, with React
 </table>
 
 ## GitHub stats
-<img src="./profile/stats.svg" height="170" alt="GitHub stats" />
-<img src="./profile/top-langs.svg" height="170" alt="Most used languages" />
+<p align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Most used languages" />
+</p>
 <!--
 **sziki12/sziki12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
